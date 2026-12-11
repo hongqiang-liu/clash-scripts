@@ -79,7 +79,6 @@ const DIRECT_RULES = [
   "DOMAIN-KEYWORD,feishu,DIRECT",
   "DOMAIN-SUFFIX,dingtalk.com,DIRECT",
   "DOMAIN-SUFFIX,dingtalkapps.com,DIRECT",
-  "DOMAIN-SUFFIX,linkdoc.com,DIRECT",
   "DOMAIN-SUFFIX,youdao.com,DIRECT",
   "DOMAIN-SUFFIX,bing.com,DIRECT",
 ];
